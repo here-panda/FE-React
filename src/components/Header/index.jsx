@@ -1,7 +1,7 @@
 import styles from "./index.module.css";
 
-const Footer = () => {
-  return <footer className={styles.container}>Footer</footer>;
+const Header = () => {
+  return <header className={styles.container}>header</header>;
 };
 
-export default Footer;
+export default Header;
