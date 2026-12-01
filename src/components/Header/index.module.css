@@ -1,2 +1,52 @@
 .container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 154px 19px 140px;
+  gap: 11px;
+  border-bottom: 1px solid #191919;
+  @media (max-width: 400px) {
+    padding: 10px 0px 14px 16px;
+    justify-content: flex-start;
+  }
+}
+.searchBlank {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 8px 9px;
+  gap: 5px;
+  border-radius: 8px;
+  border: 1px solid #a7a7ac;
+  input {
+    border: none;
+    outline: none;
+    background: none;
+  }
+}
+h1 {
+  color: #191919;
+  font-family: "Noto Serif KR";
+  font-size: 21px;
+  font-weight: 700;
+}
+p {
+  color: #191919;
+  font-family: "Noto Serif KR";
+  font-size: 12px;
+  font-weight: 700;
+}
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+}
+.search {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
 }
