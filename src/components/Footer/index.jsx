@@ -1,7 +1,46 @@
 import styles from "./index.module.css";
+import homeIcon from "../../assets/homeIcon.svg";
+import likeIcon from "../../assets/likeIcon.svg";
+import searchIcon from "../../assets/searchIcon.svg";
+import { useTab } from "../../store/tabStore";
 
 const Footer = () => {
-  return <footer className={styles.container}>footer</footer>;
+  const currentTab = useTab((state) => state.tab);
+  const handleChangeTab = useTab((state) => state.updateTab);
+
+  const TAB = {
+    홈: "home",
+    탐색: "search",
+    찜: "like",
+  };
+
+  const TAB_MENU = [
+    { title: "홈", icon: homeIcon, href: "" },
+    { title: "탐색", icon: searchIcon, href: "" },
+    { title: "찜", icon: likeIcon, href: "" },
+  ];
+
+  return (
+    <footer className={styles.container}>
+      {TAB_MENU.map((tab) => (
+        <div
+          draggable={false}
+          className={`${styles.tab} ${currentTab === TAB[tab.title] && styles.active}`}
+          onClick={() => {
+            handleChangeTab(TAB[tab.title]);
+          }}
+        >
+          <img
+            draggable={false}
+            src={tab.icon}
+            className={styles.tabIcon}
+            alt={tab.title}
+          />
+          <p className={styles.title}>{tab.title}</p>
+        </div>
+      ))}
+    </footer>
+  );
 };
 
 export default Footer;

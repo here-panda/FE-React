@@ -1,2 +1,45 @@
 .container {
+  width: 100%;
+  position: fixed;
+  bottom: 0px;
+  left: 0px;
+  border-top: 1px solid #191919;
+  padding: 8px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 76px;
+
+  @media (max-width: 390px) {
+    gap: 36px;
+  }
+}
+
+.tab {
+  user-select: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+
+  width: 64px;
+  padding: 8px 20px;
+  border-radius: 12px;
+}
+
+.tab.active {
+  background: #c9c9cd;
+}
+
+.tabIcon {
+  width: 16px;
+  height: 16px;
+}
+
+.title {
+  color: #191919;
+  font-family: "Noto Serif KR";
+  font-size: 12px;
+  font-weight: 700;
 }
