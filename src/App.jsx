@@ -4,17 +4,22 @@ import styles from "./App.module.css";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
 import HotItem from "./components/HotItem";
+import ProductListSection from "./components/ProductListSection";
 
 function App() {
   const { data: homeData } = useQuery({ queryKey: ["home"], queryFn: getHome });
 
+  console.log(homeData);
   return (
     <div className={styles.container}>
-      <div className={styles.layout}>
-        <Header />
-        <HotItem homeData={homeData} />
-        <Footer />
-      </div>
+      <Header />
+      {/* <HotItem /> */}
+      <ProductListSection
+        products={homeData?.products}
+        categories={homeData?.categories}
+        featureds={homeData?.featured}
+      />
+      <Footer />
     </div>
   );
 }

@@ -1,7 +1,13 @@
-// @ts-ignore CSS module declarations are not configured in this project.
 import styles from "./index.module.css";
 
-const ProductListSection = () => {
+const ProductListSection = ({ products, featureds, categories }) => {
+  let filteredData = products?.filter((product) => {
+    const productId = product.id;
+    const featuredIdList = featureds?.map((featured) => featured.id);
+
+    return !featuredIdList.includes(productId);
+  });
+
   return (
     <section className={styles.container}>
       <div className={styles.sectionHeader}>
