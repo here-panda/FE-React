@@ -1,0 +1,23 @@
+.pictureOutLine {
+  border: 1px solid #191919;
+  background: #fff;
+  box-shadow: 8px 8px 0 0 #191919;
+  padding: 12.6px 11.6px 43.5px 13.2px;
+  transform: rotate(3deg);
+  position: relative;
+}
+.FoodPicture {
+  background: #f2f2f3;
+  width: 430px;
+  height: 295px;
+  min-width: 145px;
+  min-height: 110px;
+}
+.tape {
+  position: absolute;
+  top: -5%;
+  right: 35%;
+  transform: rotate(-8deg);
+  @media (max-width: 400px) {
+  }
+}
