@@ -1,6 +1,6 @@
 import styles from "./index.module.css";
 
-const PickBadge = () => {
+const Badge = () => {
   return (
     <div className={styles.PickBadge}>
       <p>성수 디저트 Pick</p>
@@ -8,4 +8,4 @@ const PickBadge = () => {
   );
 };
 
-export default PickBadge;
+export default Badge;
