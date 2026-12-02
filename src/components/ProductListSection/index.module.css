@@ -1,0 +1,27 @@
+.container {
+  width: 100%;
+  padding: 12px 20px;
+  background: #fff;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .title {
+    color: #191919;
+    font-family: "Noto Serif KR";
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  .count {
+    color: #191919;
+    font-family: "Noto Serif KR";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+  }
+}
