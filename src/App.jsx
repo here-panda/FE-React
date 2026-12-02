@@ -10,9 +10,11 @@ function App() {
 
   return (
     <div className={styles.container}>
-      <Header />
-      <HotItem />
-      <Footer />
+      <div className={styles.layout}>
+        <Header />
+        <HotItem />
+        <Footer />
+      </div>
     </div>
   );
 }

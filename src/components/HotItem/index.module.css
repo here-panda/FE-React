@@ -3,7 +3,7 @@
   flex-direction: column;
   justify-content: flex-start;
   align-items: flex-start;
-  width: 100%;
+  width: fit-content;
   gap: 14px;
 }
 .mainText {
@@ -21,8 +21,10 @@
 .HotItem {
   display: flex;
   flex-direction: row;
+  justify-content: center;
   margin: 48.09px 140px 0;
-  padding: 0 0 7px 0;
-  gap: 36px;
+  width: 100%;
+  padding: 0 40px 25px;
+  gap: 200px;
   border-bottom: 1px solid #191919;
 }
