@@ -17,7 +17,7 @@ api.interceptors.response.use(
   },
 );
 
-export const getHome = () => {
-  const result = api.get("/v1/home");
+export const getHome = async () => {
+  const result = await api.get("/v1/home");
   return result;
 };
