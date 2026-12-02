@@ -1,13 +1,13 @@
 import styles from "./index.module.css";
 import Buttons from "../Buttons";
-import PickBadge from "../PickBadge";
 import FoodPicture from "../FoodPicture";
+import Badge from "../Badge";
 
 const HotItem = () => {
   return (
     <div className={styles.HotItem}>
       <div className={styles.hotItemText}>
-        <PickBadge />
+        <Badge />
         <h1 className={styles.mainText}>
           딸기 생크림
           <br /> 케이크
