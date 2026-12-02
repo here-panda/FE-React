@@ -10,8 +10,10 @@
   background: #f2f2f3;
   width: 430px;
   height: 295px;
-  min-width: 145px;
-  min-height: 110px;
+  @media (max-width: 400px) {
+    min-width: 145px;
+    min-height: 110px;
+  }
 }
 .tape {
   position: absolute;
