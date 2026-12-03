@@ -59,5 +59,17 @@ p {
   height: 106px;
   object-fit: none;
   object-position: center;
-  transform: scale(0.6);
+  transform: scale(0.8);
+}
+
+@media (max-width: 375px) {
+  .header {
+    justify-content: flex-start;
+    gap: 10px;
+
+    .logo,
+    .search {
+      display: contents;
+    }
+  }
 }

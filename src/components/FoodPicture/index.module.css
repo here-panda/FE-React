@@ -28,6 +28,11 @@
   right: 35%;
   transform: rotate(-8deg);
   @media (max-width: 375px) {
+    position: absolute;
+    top: -8%;
+    right: 15%;
+    transform: rotate(-8deg);
+    transform: scale(0.7);
   }
 }
 .realPicture {
