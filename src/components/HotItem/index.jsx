@@ -18,7 +18,7 @@ const HotItem = ({ homeData }) => {
       </div>
       <FoodPicture
         src={homeData?.featured[0].imageUrl}
-        caption={"alalal"}
+        caption={homeData?.featured[0].displayCaption}
         width={430}
         height={295}
       />
