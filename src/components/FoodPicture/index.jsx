@@ -11,10 +11,12 @@ const FoodPicture = ({ src, caption, width, height }) => {
         <div className={styles.FoodPicture}>
           {" "}
           <img
-            style={{
-              width: `${width}px`,
-              height: `${height}px`,
-            }}
+            style={
+              {
+                // width: `${width}px`,
+                // height: `${height}px`,
+              }
+            }
             className={src ? styles.realPicture : styles.loadingImage}
             src={src ? src : Loading_Panda}
           />
