@@ -3,19 +3,20 @@ import Buttons from "../Buttons";
 import FoodPicture from "../FoodPicture";
 import Badge from "../Badge";
 
-const HotItem = () => {
+const HotItem = ({ homeData }) => {
   return (
     <div className={styles.HotItem}>
       <div className={styles.hotItemText}>
-        <Badge />
-        <h1 className={styles.mainText}>
-          딸기 생크림
-          <br /> 케이크
-        </h1>
-        <p className={styles.infoText}>겹겹이 쌓은 딸기와 부드러운 크림.</p>
+        <Badge
+          title={homeData?.featured[0].location?.split(" ")[0] + " 디저트 픽"}
+        />
+        <h1 className={styles.mainText}>{homeData?.featured[0].name}</h1>
+        <p className={styles.infoText}>
+          {homeData?.featured[0].displayCaption}
+        </p>
         <Buttons />
       </div>
-      <FoodPicture />
+      <FoodPicture homeData={homeData} />
     </div>
   );
 };
