@@ -5,11 +5,10 @@
   padding: 12.6px 11.6px 43.5px 13.2px;
   transform: rotate(3deg);
   position: relative;
+  width: fit-content;
 }
 .FoodPicture {
   background: #f2f2f3;
-  width: 430px;
-  height: 295px;
   overflow: hidden;
   display: flex;
   align-items: center;
@@ -30,7 +29,7 @@
 .realPicture {
   width: 100%;
   height: auto;
-  aspect-ratio: 707/884;
+  /* aspect-ratio: 707/884; */
 }
 .loadingImage {
   width: 100%;

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import styles from "./index.module.css";
 import CategoryList from "../CategoryList";
+import ProductGrid from "../ProductGrid";
 
 const ProductListSection = ({ products, featureds, categories }) => {
   const [selectedCategory, setSelectedCategory] = useState("전체");
@@ -27,6 +28,7 @@ const ProductListSection = ({ products, featureds, categories }) => {
         selectedCategory={selectedCategory}
         handleChangeCategory={handleChangeCategory}
       />
+      <ProductGrid products={filteredData} />
     </section>
   );
 };

@@ -2,9 +2,7 @@ import styles from "./index.module.css";
 import tape from "../../assets/회색 테이프.png";
 import Loading_Panda from "../../assets/loading panda.gif";
 
-const FoodPicture = ({ homeData }) => {
-  const isExistImage = homeData?.featured[0]?.imageUrl;
-
+const FoodPicture = ({ src, caption, width, height }) => {
   return (
     <div>
       <div className={styles.pictureOutLine}>
@@ -12,10 +10,13 @@ const FoodPicture = ({ homeData }) => {
         <div className={styles.FoodPicture}>
           {" "}
           <img
-            className={isExistImage ? styles.realPicture : styles.loadingImage}
-            src={isExistImage ? homeData?.featured[0].imageUrl : Loading_Panda}
+            style={{
+              width: `${width}px`,
+              height: `${height}px`,
+            }}
+            className={src ? styles.realPicture : styles.loadingImage}
+            src={src ? src : Loading_Panda}
           />
-          {/* || src={} */}
         </div>
       </div>
     </div>

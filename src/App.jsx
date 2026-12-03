@@ -20,7 +20,7 @@ function App() {
         <div className={styles.container}>
           <div className={styles.layout}>
             <Header />
-            <HotItem />
+            <HotItem homeData={homeData} />
             <ProductListSection
               products={homeData?.products}
               featureds={homeData?.featured}

@@ -16,7 +16,12 @@ const HotItem = ({ homeData }) => {
         </p>
         <Buttons />
       </div>
-      <FoodPicture homeData={homeData} />
+      <FoodPicture
+        src={homeData?.featured[0].imageUrl}
+        caption={"alalal"}
+        width={430}
+        height={295}
+      />
     </div>
   );
 };
