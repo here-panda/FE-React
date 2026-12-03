@@ -12,7 +12,7 @@ function App() {
     <div className={styles.container}>
       <div className={styles.layout}>
         <Header />
-        <HotItem />
+        <HotItem homeData={homeData} />
         <Footer />
       </div>
     </div>

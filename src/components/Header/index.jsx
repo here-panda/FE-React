@@ -1,12 +1,12 @@
 import styles from "./index.module.css";
-import panda from "../../../public/panda.svg";
-import Magnifier from "../../../public/Magnifier.svg";
+import panda from "../../assets/panda.png";
+import Magnifier from "../../assets//Magnifier.svg";
 
 const Header = () => {
   return (
     <header className={styles.container}>
       <div className={styles.logo}>
-        <img src={panda} />
+        <img src={panda} className={styles.character} />
         <h1>여기판다</h1>
       </div>
       <div className={styles.search}>
