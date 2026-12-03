@@ -7,20 +7,30 @@ import HotItem from "./components/HotItem";
 import ProductListSection from "./components/ProductListSection";
 
 function App() {
-  const { data: homeData } = useQuery({ queryKey: ["home"], queryFn: getHome });
+  const { data: homeData, isLoading: isLoadingHomeData } = useQuery({
+    queryKey: ["home"],
+    queryFn: getHome,
+  });
 
-  console.log(homeData);
   return (
-    <div className={styles.container}>
-      <Header />
-      {/* <HotItem /> */}
-      <ProductListSection
-        products={homeData?.products}
-        categories={homeData?.categories}
-        featureds={homeData?.featured}
-      />
-      <Footer />
-    </div>
+    <>
+      {isLoadingHomeData ? (
+        <div>loading...</div>
+      ) : (
+        <div className={styles.container}>
+          <div className={styles.layout}>
+            <Header />
+            <HotItem />
+            <ProductListSection
+              products={homeData?.products}
+              featureds={homeData?.featured}
+              categories={homeData?.categories}
+            />
+            <Footer />
+          </div>
+        </div>
+      )}
+    </>
   );
 }
 
