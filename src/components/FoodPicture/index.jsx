@@ -2,10 +2,16 @@ import styles from "./index.module.css";
 import tape from "../../assets/회색 테이프.png";
 import Loading_Panda from "../../assets/loading panda.gif";
 
-const FoodPicture = ({ src, caption, width, height }) => {
+const FoodPicture = ({ src, caption, width, height, direction }) => {
   return (
     <div>
-      <div className={styles.pictureOutLine}>
+      <div
+        className={
+          direction === "right"
+            ? styles.pictureOutLineRight
+            : styles.pictureOutLineLeft
+        }
+      >
         <img className={styles.tape} src={tape} />
         <div className={styles.FoodPicture}>
           {" "}

@@ -1,9 +1,18 @@
-.pictureOutLine {
+.pictureOutLineLeft {
   border: 1px solid #191919;
   background: #fff;
   box-shadow: 8px 8px 0 0 #191919;
   padding: 12.6px 11.6px 43.5px 13.2px;
-  transform: rotate(3deg);
+  transform: rotate(7deg);
+  position: relative;
+  width: fit-content;
+}
+.pictureOutLineRight {
+  border: 1px solid #191919;
+  background: #fff;
+  box-shadow: 8px 8px 0 0 #191919;
+  padding: 12.6px 11.6px 43.5px 13.2px;
+  transform: rotate(-2deg);
   position: relative;
   width: fit-content;
 }
