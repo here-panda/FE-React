@@ -3,7 +3,7 @@
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
-  padding: 16px 40px 19px;
+  padding: 0px 40px 0px;
   gap: 11px;
   width: 100%;
   border-bottom: 1px solid #191919;
@@ -50,4 +50,11 @@ p {
   justify-content: center;
   align-items: center;
   gap: 18px;
+}
+.character {
+  width: 115px;
+  height: 106px;
+  object-fit: none;
+  object-position: center;
+  transform: scale(0.6);
 }
