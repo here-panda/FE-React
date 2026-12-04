@@ -4,6 +4,7 @@ import Loading_Panda from "../../assets/loading panda.gif";
 import underscore from "../../assets/underscore.svg";
 
 const FoodPicture = ({ src, caption, width, height, direction }) => {
+  const captionArray = caption.split(",");
   return (
     <div>
       <div
@@ -17,17 +18,18 @@ const FoodPicture = ({ src, caption, width, height, direction }) => {
         <div className={styles.FoodPicture}>
           {" "}
           <img
-            style={
-              {
-                // width: `${width}px`,
-                // height: `${height}px`,
-              }
-            }
+            style={{
+              width: `${width}px`,
+              height: `${height}px`,
+            }}
             className={src ? styles.realPicture : styles.loadingImage}
             src={src ? src : Loading_Panda}
           />
           <div className={styles.test}>
-            <p className={styles.caption}>{caption}</p>
+            <div className={styles.caption}>
+              <p>{captionArray[0] + ","}</p>
+              <p>{captionArray[1]}</p>
+            </div>
             <img className={styles.underscore} src={underscore} />
           </div>
         </div>
