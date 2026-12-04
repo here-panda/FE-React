@@ -1,6 +1,7 @@
 import styles from "./index.module.css";
 import tape from "../../assets/회색 테이프.png";
 import Loading_Panda from "../../assets/loading panda.gif";
+import underscore from "../../assets/underscore.svg";
 
 const FoodPicture = ({ src, caption, width, height, direction }) => {
   return (
@@ -16,13 +17,19 @@ const FoodPicture = ({ src, caption, width, height, direction }) => {
         <div className={styles.FoodPicture}>
           {" "}
           <img
-            style={{
-              width: `${width}px`,
-              height: `${height}px`,
-            }}
+            style={
+              {
+                // width: `${width}px`,
+                // height: `${height}px`,
+              }
+            }
             className={src ? styles.realPicture : styles.loadingImage}
             src={src ? src : Loading_Panda}
           />
+          <div className={styles.test}>
+            <p className={styles.caption}>{caption}</p>
+            <img className={styles.underscore} src={underscore} />
+          </div>
         </div>
       </div>
     </div>

@@ -10,7 +10,7 @@ const Header = () => {
         <h1>여기판다</h1>
       </div>
       <div className={styles.search}>
-        <p>● 성수동</p>
+        <p>성수동</p>
         <div className={styles.searchBlank}>
           <img src={Magnifier} />
           <input placeholder="상품 검색" />

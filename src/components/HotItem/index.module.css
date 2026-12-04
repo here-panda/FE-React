@@ -11,12 +11,24 @@
   font-family: "Noto Serif KR";
   font-size: 56px;
   font-weight: 700;
+  @media (max-width: 375px) {
+    color: #191919;
+    font-family: "Noto Serif KR";
+    font-size: 27px;
+    font-weight: 700;
+  }
 }
 .infoText {
   color: #191919;
   font-family: "Noto Serif KR";
   font-size: 16px;
   font-weight: 400;
+  @media (max-width: 375px) {
+    color: #191919;
+    font-family: "Noto Serif KR";
+    font-size: 13px;
+    font-weight: 400;
+  }
 }
 .HotItem {
   display: flex;
@@ -27,4 +39,14 @@
   padding: 0 40px 25px;
   gap: 200px;
   border-bottom: 1px solid #191919;
+  @media (max-width: 375px) {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 17px 0 0 0;
+    width: 100%;
+    padding: 0 40px 25px;
+    gap: 14px;
+    border-bottom: 1px solid #191919;
+  }
 }
