@@ -3,23 +3,23 @@ import Buttons from "../Buttons";
 import FoodPicture from "../FoodPicture";
 import Badge from "../Badge";
 
-const HotItem = ({ homeData }) => {
+const HotItem = ({ name, location, hashtags, imageUrl, displayCaption }) => {
   return (
     <div className={styles.HotItem}>
       <div className={styles.hotItemText}>
-        <Badge
-          title={homeData?.featured[0].location?.split(" ")[0] + " 디저트 픽"}
-        />
-        <h1 className={styles.mainText}>{homeData?.featured[0].name}</h1>
-        <p className={styles.infoText}>{homeData?.featured[0].location}</p>
-        <p className={styles.infoText}>
-          {homeData?.featured[0].sources[0].hashtags?.join(" ")}
-        </p>
+        <Badge title={location?.split(" ")[0] + " 디저트 픽"} />
+        <h1 className={styles.mainText}>{name}</h1>
+        <p className={styles.infoText}>{location}</p>
+        <div className={`${styles.hashtags} ${styles.infoText}`}>
+          {hashtags.map((hashtag) => (
+            <p className={styles.hashtag}>{hashtag}</p>
+          ))}
+        </div>
         <Buttons />
       </div>
       <FoodPicture
-        src={homeData?.featured[0].imageUrl}
-        caption={homeData?.featured[0].displayCaption}
+        src={imageUrl}
+        caption={displayCaption}
         width={430}
         height={295}
       />
