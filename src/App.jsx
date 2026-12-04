@@ -20,7 +20,13 @@ function App() {
         <div className={styles.container}>
           <div className={styles.layout}>
             <Header />
-            <HotItem homeData={homeData} />
+            <HotItem
+              name={homeData?.featured[0].name}
+              location={homeData?.featured[0]?.location}
+              hashtags={homeData?.featured[0]?.sources[0]?.hashtags}
+              imageUrl={homeData?.featured[0]?.imageUrl}
+              displayCaption={homeData?.featured[0]?.displayCaption}
+            />
             <ProductListSection
               products={homeData?.products}
               featureds={homeData?.featured}

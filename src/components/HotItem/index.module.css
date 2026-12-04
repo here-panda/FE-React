@@ -3,7 +3,7 @@
   flex-direction: column;
   justify-content: flex-start;
   align-items: flex-start;
-  width: fit-content;
+  width: 100%;
   gap: 25px;
 }
 .mainText {
@@ -11,6 +11,8 @@
   font-family: "Noto Serif KR";
   font-size: 56px;
   font-weight: 700;
+  word-break: keep-all;
+
   @media (max-width: 375px) {
     color: #191919;
     font-family: "Noto Serif KR";
@@ -23,6 +25,8 @@
   font-family: "Noto Serif KR";
   font-size: 16px;
   font-weight: 400;
+  word-break: keep-all;
+
   @media (max-width: 375px) {
     color: #191919;
     font-family: "Noto Serif KR";
@@ -30,6 +34,17 @@
     font-weight: 400;
   }
 }
+
+.hashtags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.hashtag {
+  white-space: nowrap;
+}
+
 .HotItem {
   display: flex;
   flex-direction: row;
@@ -43,9 +58,9 @@
     display: flex;
     flex-direction: row;
     justify-content: center;
-    margin: 17px 0 0 0;
+    margin: 16px 0 0 0;
     width: 100%;
-    padding: 0 40px 25px;
+    padding: 0 20px 12px;
     gap: 14px;
     border-bottom: 1px solid #191919;
   }

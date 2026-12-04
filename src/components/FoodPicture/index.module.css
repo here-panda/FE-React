@@ -88,6 +88,13 @@
   transform: rotate(-5deg);
   z-index: 999;
   @media (max-width: 375px) {
-    display: none;
+    width: 200px;
+    height: 150px;
+    position: absolute;
+    left: -30px;
+    bottom: -25px;
+    transform: rotate(-5deg);
+    transform: scale(0.4);
+    z-index: 999;
   }
 }
