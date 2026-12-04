@@ -2,8 +2,27 @@
   display: flex;
   padding: 9px 14px;
   align-items: center;
-  gap: 12px;
   border: 1px solid #191919;
   background: #c9c9cd;
   width: fit-content;
+  @media (max-width: 375px) {
+    display: flex;
+    padding: 7px 12px;
+    align-items: center;
+    border: 1px solid #191919;
+    background: #c9c9cd;
+    width: fit-content;
+  }
+}
+.badgeTex {
+  color: #191919;
+  font-family: "Noto Serif KR";
+  font-size: 15px;
+  font-weight: 700;
+  @media (max-width: 375px) {
+    color: #191919;
+    font-family: "Noto Serif KR";
+    font-size: 13px;
+    font-weight: 700;
+  }
 }
