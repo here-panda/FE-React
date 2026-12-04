@@ -1,0 +1,65 @@
+.pictureOutLine {
+  border: 1px solid #191919;
+  background: #fff;
+  box-shadow: 8px 8px 0 0 #191919;
+  padding: 12.6px 11.6px 43.5px 13.2px;
+  position: relative;
+  width: fit-content;
+  text-decoration: none;
+}
+.pictureOutLine {
+  border: 1px solid #191919;
+  background: #fff;
+  box-shadow: 8px 8px 0 0 #191919;
+  padding: 12.6px 11.6px 43.5px 13.2px;
+  position: relative;
+  width: fit-content;
+}
+.FoodPicture {
+  background: #f2f2f3;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+
+  @media (max-width: 400px) {
+    min-width: 145px;
+    min-height: 110px;
+  }
+}
+.tape {
+  position: absolute;
+  top: -5%;
+  right: 35%;
+  transform: rotate(-8deg);
+  @media (max-width: 400px) {
+  }
+}
+.realPicture {
+  aspect-ratio: 1/1;
+  width: 100%;
+  height: auto;
+}
+.loadingImage {
+  width: 100%;
+  height: 100%;
+}
+
+.info {
+  .name {
+    color: #191919;
+    font-family: "Noto Serif KR";
+    font-size: 20.18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+  }
+
+  .category {
+    color: #56565d;
+    font-family: "Noto Serif KR";
+    font-size: 16.46px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+  }
+}

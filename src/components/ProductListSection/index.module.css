@@ -26,9 +26,12 @@
   }
 }
 
-.categories {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 8px;
+.catalog {
+  margin-top: 12px;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.productsWrapper {
+  margin-top: 40px;
 }

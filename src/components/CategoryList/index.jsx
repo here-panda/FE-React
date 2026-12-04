@@ -12,7 +12,6 @@ const CategoryList = ({
     <div className={styles.categories}>
       {allCategories?.map((category) => {
         const isSelected = category.name === selectedCategory;
-        console.log({ name: category.name, selectedCategory });
         return (
           <Tab
             title={category.name}

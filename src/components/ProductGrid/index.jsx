@@ -1,16 +1,16 @@
-import FoodPicture from "../FoodPicture";
+import ProductCard from "../ProductCard";
 import styles from "./index.module.css";
 
 const ProductGrid = ({ products }) => {
+  console.log(products);
   return (
     <section className={styles.container}>
-      {products?.map((product, idx) => (
-        <FoodPicture
+      {products?.map((product) => (
+        <ProductCard
+          title={product.name}
+          category={product.category}
           src={product?.imageUrl}
-          caption={""}
-          width={295}
-          height={200}
-          direction={idx % 2 === 0 ? "right" : "left"}
+          instagramUrl={product?.sources[0]?.sourceUrl}
         />
       ))}
     </section>
