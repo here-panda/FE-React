@@ -4,12 +4,12 @@
   justify-content: flex-start;
   align-items: flex-start;
   width: 100%;
-  gap: 25px;
+  gap: 35px;
 }
 .mainText {
   color: #191919;
   font-family: "Noto Serif KR";
-  font-size: 56px;
+  font-size: 76px;
   font-weight: 700;
   word-break: keep-all;
 
@@ -51,7 +51,7 @@
   justify-content: center;
   margin: 48.09px 140px 0;
   width: 100%;
-  padding: 0 40px 25px;
+  padding: 0 40px 40px;
   gap: 200px;
   border-bottom: 1px solid #191919;
   @media (max-width: 375px) {

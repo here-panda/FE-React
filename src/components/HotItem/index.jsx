@@ -10,10 +10,12 @@ const HotItem = ({ name, location, hashtags, imageUrl, displayCaption }) => {
         <Badge title={location?.split(" ")[0] + " 디저트 픽"} />
         <h1 className={styles.mainText}>{name}</h1>
         <p className={styles.infoText}>{location}</p>
-        <div className={`${styles.hashtags} ${styles.infoText}`}>
-          {hashtags.map((hashtag) => (
-            <p className={styles.hashtag}>{hashtag}</p>
-          ))}
+        <div className={styles.info}>
+          <div className={`${styles.hashtags} ${styles.infoText}`}>
+            {hashtags.map((hashtag) => (
+              <p className={styles.hashtag}>{hashtag}</p>
+            ))}
+          </div>
         </div>
         <Buttons />
       </div>
