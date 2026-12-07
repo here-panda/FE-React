@@ -7,13 +7,7 @@ const FoodPicture = ({ src, caption, width, height, direction }) => {
   const captionArray = caption.split(",");
   return (
     <div>
-      <div
-        className={
-          direction === "right"
-            ? styles.pictureOutLineRight
-            : styles.pictureOutLineLeft
-        }
-      >
+      <div className={styles.pictureOutLine}>
         <img className={styles.tape} src={tape} />
         <div className={styles.FoodPicture}>
           {" "}
@@ -27,8 +21,7 @@ const FoodPicture = ({ src, caption, width, height, direction }) => {
           />
           <div className={styles.test}>
             <div className={styles.caption}>
-              <p>{captionArray[0] + ","}</p>
-              <p>{captionArray[1]}</p>
+              <p className={styles.captionText}>{captionArray[0] + ","}</p>
             </div>
             <img className={styles.underscore} src={underscore} />
           </div>

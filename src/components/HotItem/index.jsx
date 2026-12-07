@@ -17,14 +17,14 @@ const HotItem = ({ name, location, hashtags, imageUrl, displayCaption }) => {
             ))}
           </div>
         </div>
+        <FoodPicture
+          src={imageUrl}
+          caption={displayCaption}
+          width={430}
+          height={295}
+        />
         <Buttons />
       </div>
-      <FoodPicture
-        src={imageUrl}
-        caption={displayCaption}
-        width={430}
-        height={295}
-      />
     </div>
   );
 };
