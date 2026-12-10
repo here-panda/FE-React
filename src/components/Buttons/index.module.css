@@ -4,17 +4,24 @@
   font-size: 15px;
   font-weight: 700;
   @media (max-width: 375px) {
-    color: #191919;
-    font-family: "Noto Serif KR";
-    font-size: 13px;
+    color: #fff;
+    font-family: "Noto Sans KR";
+    font-size: 15px;
     font-weight: 700;
+    line-height: 22px;
   }
 }
 .bntStyle {
   display: flex;
-  padding: 9px 14px;
   align-items: center;
   border: 1px solid #191919;
   background: #c9c9cd;
   box-shadow: 2px 0px 0 0 #191919;
+  @media (max-width: 375px) {
+    height: 45px;
+    padding: 0 14px 0 16px;
+    align-items: center;
+    border-radius: 3px;
+    background: #191919;
+  }
 }
