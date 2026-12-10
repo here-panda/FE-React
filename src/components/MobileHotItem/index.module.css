@@ -1,0 +1,41 @@
+.hotItemText {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
+  gap: 35px;
+}
+.mainText {
+  word-break: keep-all;
+  color: #191919;
+  font-family: "Noto Serif KR";
+  font-size: 27px;
+  font-weight: 700;
+}
+.infoText {
+  word-break: keep-all;
+  color: #191919;
+  font-family: "Noto Serif KR";
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.HotItem {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 16px 0 0 0;
+  width: 100%;
+  padding: 0 20px 12px;
+  gap: 14px;
+  border-bottom: 1px solid #191919;
+}
+.photoBtn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  gap: 21px;
+}

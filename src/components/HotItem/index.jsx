@@ -1,6 +1,6 @@
 import styles from "./index.module.css";
 import Buttons from "../Buttons";
-import FoodPicture from "../FoodPicture";
+import FoodPicture from "../MobileFoodPicture";
 import Badge from "../Badge";
 
 const HotItem = ({ name, location, hashtags, imageUrl, displayCaption }) => {
@@ -17,14 +17,14 @@ const HotItem = ({ name, location, hashtags, imageUrl, displayCaption }) => {
             ))}
           </div>
         </div>
-        <FoodPicture
-          src={imageUrl}
-          caption={displayCaption}
-          width={430}
-          height={295}
-        />
         <Buttons />
       </div>
+      <FoodPicture
+        src={imageUrl}
+        caption={displayCaption}
+        width={430}
+        height={295}
+      />
     </div>
   );
 };

@@ -1,0 +1,122 @@
+.pictureOutLineLeft {
+  border: 1px solid #191919;
+  background: #fff;
+  box-shadow: 8px 8px 0 0 #191919;
+  padding: 12.6px 11.6px 43.5px 13.2px;
+  transform: rotate(7deg);
+  position: relative;
+  width: fit-content;
+}
+.pictureOutLineRight {
+  border: 1px solid #191919;
+  background: #fff;
+  box-shadow: 8px 8px 0 0 #191919;
+  padding: 12.6px 11.6px 43.5px 13.2px;
+  transform: rotate(-2deg);
+  position: relative;
+  width: fit-content;
+  @media (max-width: 375px) {
+    max-width: 327px;
+    max-height: 298px;
+    width: 100%;
+    height: 100%;
+  }
+}
+.pictureOutLine {
+  background-color: red;
+  border: 1px solid #191919;
+  background: #fff;
+  box-shadow: 4px 4px 0 0 #191919;
+  padding: 12.6px 11.6px 43.5px 13.2px;
+  position: relative;
+  width: 100%;
+  @media (max-width: 375px) {
+    /* max-width: 327px; */
+    max-height: 298px;
+    width: 100%;
+    height: 100%;
+  }
+}
+.FoodPicture {
+  background: #f2f2f3;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+
+  @media (max-width: 375px) {
+    width: 100%;
+    min-height: 245.1px;
+  }
+}
+.tape {
+  position: absolute;
+  top: -5%;
+  right: 35%;
+  transform: rotate(-8deg);
+  @media (max-width: 375px) {
+    width: 68px;
+    height: 16px;
+    position: absolute;
+    top: -2.5%;
+    right: 50%;
+    transform: translateX(50%);
+  }
+}
+.realPicture {
+  width: 100%;
+  height: auto;
+  @media (max-width: 375px) {
+    width: 100% !important;
+    height: 245.1px !important;
+  }
+}
+.loadingImage {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+.caption {
+  transform: rotate(-8deg);
+  position: absolute;
+  left: 32.47px;
+  bottom: 90px;
+  @media (max-width: 375px) {
+    transform: rotate(0deg);
+    position: absolute;
+    left: 15px;
+    bottom: 5px;
+  }
+}
+.captionText {
+  white-space: pre-line;
+  -webkit-text-stroke-width: 1.3px;
+  -webkit-text-stroke-color: #111;
+  color: #fff;
+  font-family: "Nanum Brush Script";
+  font-size: 39px;
+  font-weight: 400;
+  line-height: 100%;
+  @media (max-width: 375px) {
+    white-space: normal;
+    -webkit-text-stroke-width: 0;
+    -webkit-text-stroke-color: transparent;
+    color: #191919;
+    font-family: "Nanum Brush Script";
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 35px;
+    letter-spacing: -0.2px;
+  }
+}
+.underscore {
+  width: 200px;
+  height: 150px;
+  position: absolute;
+  left: 40px;
+  bottom: -90px;
+  transform: rotate(3deg);
+  z-index: 999;
+  @media (max-width: 375px) {
+    display: none;
+  }
+}

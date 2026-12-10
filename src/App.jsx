@@ -5,6 +5,7 @@ import Footer from "./components/Footer";
 import Header from "./components/Header";
 import HotItem from "./components/HotItem";
 import ProductListSection from "./components/ProductListSection";
+import MobileHotItem from "./components/MobileHotItem/Index";
 
 function App() {
   const { data: homeData, isLoading: isLoadingHomeData } = useQuery({
@@ -20,7 +21,7 @@ function App() {
         <div className={styles.container}>
           <div className={styles.layout}>
             <Header />
-            <HotItem
+            <MobileHotItem
               name={homeData?.featured[0].name}
               location={homeData?.featured[0]?.location}
               hashtags={homeData?.featured[0]?.sources[0]?.hashtags}
