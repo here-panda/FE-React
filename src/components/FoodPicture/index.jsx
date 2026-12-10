@@ -3,7 +3,7 @@ import tape from "../../assets/회색 테이프.png";
 import Loading_Panda from "../../assets/loading panda.gif";
 import underscore from "../../assets/underscore.svg";
 
-const FoodPicture = ({ src, caption, width, height, direction }) => {
+const FoodPicture = ({ src, caption, width, height }) => {
   const captionArray = caption.split(",");
   return (
     <div>
