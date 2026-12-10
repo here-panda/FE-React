@@ -5,7 +5,7 @@
   border: 1px solid #191919;
   background: #eee;
   width: fit-content;
-  @media (max-width: 375px) {
+  @media (max-width: 575px) {
     display: flex;
     padding: 7px 12px;
     align-items: center;
@@ -18,7 +18,7 @@
   font-family: "Noto Serif KR";
   font-size: 15px;
   font-weight: 700;
-  @media (max-width: 375px) {
+  @media (max-width: 575px) {
     color: #191919;
     font-family: "Noto Serif KR";
     font-size: 13px;

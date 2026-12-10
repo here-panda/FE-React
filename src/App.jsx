@@ -9,7 +9,7 @@ import MobileHotItem from "./components/MobileHotItem/Index";
 import { useIsMobile } from "./hooks/useIsMobile";
 
 function App() {
-  const isMobile = useIsMobile(375);
+  const isMobile = useIsMobile(575);
 
   const { data: homeData, isLoading: isLoadingHomeData } = useQuery({
     queryKey: ["home"],
