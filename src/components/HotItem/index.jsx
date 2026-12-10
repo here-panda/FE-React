@@ -3,7 +3,14 @@ import Buttons from "../Buttons";
 import Badge from "../Badge";
 import FoodPicture from "../FoodPicture";
 
-const HotItem = ({ name, location, hashtags, imageUrl, displayCaption }) => {
+const HotItem = ({
+  name,
+  location,
+  hashtags,
+  imageUrl,
+  displayCaption,
+  instagramUrl,
+}) => {
   return (
     <div className={styles.HotItem}>
       <div className={styles.hotItemText}>
@@ -17,7 +24,7 @@ const HotItem = ({ name, location, hashtags, imageUrl, displayCaption }) => {
             ))}
           </div>
         </div>
-        <Buttons />
+        <Buttons instagramUrl={instagramUrl} />
       </div>
       <FoodPicture
         src={imageUrl}

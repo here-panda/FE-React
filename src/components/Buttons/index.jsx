@@ -1,8 +1,13 @@
 import styles from "./index.module.css";
 
-const Buttons = () => {
+const Buttons = ({ instagramUrl }) => {
   return (
-    <button className={styles.bntStyle}>
+    <button
+      onClick={() => {
+        window.open(instagramUrl);
+      }}
+      className={styles.bntStyle}
+    >
       <p className={styles.bntText}>판매처 보기</p>
     </button>
   );
