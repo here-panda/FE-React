@@ -26,7 +26,7 @@ function App() {
             <Header />
             {isMobile ? (
               <MobileHotItem
-                name={homeData?.featured[0].name}
+                name={homeData?.featured[0]?.name}
                 location={homeData?.featured[0]?.location}
                 hashtags={homeData?.featured[0]?.sources[0]?.hashtags}
                 imageUrl={homeData?.featured[0]?.imageUrl}
@@ -35,7 +35,7 @@ function App() {
               />
             ) : (
               <HotItem
-                name={homeData?.featured[0].name}
+                name={homeData?.featured[0]?.name}
                 location={homeData?.featured[0]?.location}
                 hashtags={homeData?.featured[0]?.sources[0]?.hashtags}
                 imageUrl={homeData?.featured[0]?.imageUrl}
