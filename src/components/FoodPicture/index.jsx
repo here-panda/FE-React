@@ -6,25 +6,22 @@ import underscore from "../../assets/underscore.svg";
 const FoodPicture = ({ src, caption, width, height }) => {
   const captionArray = caption.split(",");
   return (
-    <div>
-      <div className={styles.pictureOutLine}>
-        <img className={styles.tape} src={tape} />
-        <div className={styles.FoodPicture}>
-          {" "}
-          <img
-            style={{
-              width: `${width}px`,
-              height: `${height}px`,
-            }}
-            className={src ? styles.realPicture : styles.loadingImage}
-            src={src ? src : Loading_Panda}
-          />
-          <div className={styles.test}>
-            <div className={styles.caption}>
-              <p className={styles.captionText}>{captionArray[0] + ","}</p>
-            </div>
-            <img className={styles.underscore} src={underscore} />
-          </div>
+    <div className={styles.pictureOutLine}>
+      <img className={styles.tape} src={tape} />
+      <div className={styles.FoodPicture}>
+        {" "}
+        <img
+          style={{
+            width: `${width}px`,
+            height: `${height}px`,
+          }}
+          className={src ? styles.realPicture : styles.loadingImage}
+          src={src ? src : Loading_Panda}
+        />
+        <div className={styles.caption}>
+          <p className={styles.captionText}>{captionArray[0] + ","}</p>
+          <p className={styles.captionText}>{captionArray[1]}</p>
+          <img className={styles.underscore} src={underscore} />
         </div>
       </div>
     </div>

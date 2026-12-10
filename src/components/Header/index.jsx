@@ -1,5 +1,5 @@
 import styles from "./index.module.css";
-import panda from "../../assets/panda.png";
+import panda from "../../assets/panda3.png";
 import Magnifier from "../../assets//Magnifier.svg";
 
 const Header = () => {
@@ -9,12 +9,9 @@ const Header = () => {
         <img src={panda} className={styles.character} />
         <h1>여기판다</h1>
       </div>
-      <div className={styles.search}>
-        <p>성수동</p>
-        <div className={styles.searchBlank}>
-          <img src={Magnifier} />
-          <input placeholder="상품 검색" />
-        </div>
+      <div className={styles.searchBlank}>
+        <img src={Magnifier} />
+        <input placeholder="상품 검색" />
       </div>
     </header>
   );

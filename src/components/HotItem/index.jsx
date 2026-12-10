@@ -1,7 +1,7 @@
 import styles from "./index.module.css";
 import Buttons from "../Buttons";
-import FoodPicture from "../MobileFoodPicture";
 import Badge from "../Badge";
+import FoodPicture from "../FoodPicture";
 
 const HotItem = ({ name, location, hashtags, imageUrl, displayCaption }) => {
   return (

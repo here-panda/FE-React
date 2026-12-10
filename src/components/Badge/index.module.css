@@ -3,14 +3,13 @@
   padding: 9px 14px;
   align-items: center;
   border: 1px solid #191919;
-  background: #c9c9cd;
+  background: #eee;
   width: fit-content;
   @media (max-width: 375px) {
     display: flex;
     padding: 7px 12px;
     align-items: center;
     border: 1px solid #191919;
-    background: #c9c9cd;
     width: fit-content;
   }
 }

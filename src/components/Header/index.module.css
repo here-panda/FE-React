@@ -55,11 +55,15 @@ p {
   gap: 18px;
 }
 .character {
-  width: 115px;
-  height: 106px;
-  object-fit: none;
+  width: 43px;
+  height: 41px;
+  object-fit: contain;
   object-position: center;
-  transform: scale(0.8);
+  @media (max-width: 375px) {
+    width: 43px;
+    height: 41px;
+    object-fit: contain;
+  }
 }
 
 @media (max-width: 375px) {
