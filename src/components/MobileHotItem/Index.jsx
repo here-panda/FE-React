@@ -3,7 +3,13 @@ import Buttons from "../Buttons";
 import Badge from "../Badge";
 import MobileFoodPicture from "../MobileFoodPicture";
 
-const MobileHotItem = ({ name, location, imageUrl, displayCaption }) => {
+const MobileHotItem = ({
+  name,
+  location,
+  imageUrl,
+  displayCaption,
+  instagramUrl,
+}) => {
   return (
     <div className={styles.HotItem}>
       <div className={styles.hotItemText}>
@@ -12,7 +18,7 @@ const MobileHotItem = ({ name, location, imageUrl, displayCaption }) => {
         <p className={styles.infoText}>{location}</p>
         <div className={styles.photoBtn}>
           <MobileFoodPicture src={imageUrl} caption={displayCaption} />
-          <Buttons />
+          <Buttons instagramUrl={instagramUrl} />
         </div>
       </div>
     </div>

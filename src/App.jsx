@@ -31,6 +31,7 @@ function App() {
                 hashtags={homeData?.featured[0]?.sources[0]?.hashtags}
                 imageUrl={homeData?.featured[0]?.imageUrl}
                 displayCaption={homeData?.featured[0]?.displayCaption}
+                instagramUrl={homeData?.featured[0]?.sources?.[0]?.sourceUrl}
               />
             ) : (
               <HotItem
@@ -39,6 +40,7 @@ function App() {
                 hashtags={homeData?.featured[0]?.sources[0]?.hashtags}
                 imageUrl={homeData?.featured[0]?.imageUrl}
                 displayCaption={homeData?.featured[0]?.displayCaption}
+                instagramUrl={homeData?.featured[0]?.sources?.[0]?.sourceUrl}
               />
             )}
             <ProductListSection
