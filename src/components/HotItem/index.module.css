@@ -56,7 +56,7 @@
   border-bottom: 1px solid #191919;
   @media (max-width: 375px) {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     justify-content: center;
     margin: 16px 0 0 0;
     width: 100%;
