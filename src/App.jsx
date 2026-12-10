@@ -6,8 +6,11 @@ import Header from "./components/Header";
 import HotItem from "./components/HotItem";
 import ProductListSection from "./components/ProductListSection";
 import MobileHotItem from "./components/MobileHotItem/Index";
+import { useIsMobile } from "./hooks/useIsMobile";
 
 function App() {
+  const isMobile = useIsMobile(375);
+
   const { data: homeData, isLoading: isLoadingHomeData } = useQuery({
     queryKey: ["home"],
     queryFn: getHome,
@@ -21,13 +24,23 @@ function App() {
         <div className={styles.container}>
           <div className={styles.layout}>
             <Header />
-            <MobileHotItem
-              name={homeData?.featured[0].name}
-              location={homeData?.featured[0]?.location}
-              hashtags={homeData?.featured[0]?.sources[0]?.hashtags}
-              imageUrl={homeData?.featured[0]?.imageUrl}
-              displayCaption={homeData?.featured[0]?.displayCaption}
-            />
+            {isMobile ? (
+              <MobileHotItem
+                name={homeData?.featured[0].name}
+                location={homeData?.featured[0]?.location}
+                hashtags={homeData?.featured[0]?.sources[0]?.hashtags}
+                imageUrl={homeData?.featured[0]?.imageUrl}
+                displayCaption={homeData?.featured[0]?.displayCaption}
+              />
+            ) : (
+              <HotItem
+                name={homeData?.featured[0].name}
+                location={homeData?.featured[0]?.location}
+                hashtags={homeData?.featured[0]?.sources[0]?.hashtags}
+                imageUrl={homeData?.featured[0]?.imageUrl}
+                displayCaption={homeData?.featured[0]?.displayCaption}
+              />
+            )}
             <ProductListSection
               products={homeData?.products}
               featureds={homeData?.featured}
