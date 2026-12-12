@@ -10,21 +10,22 @@
   @media (max-width: 575px) {
     width: 100%;
     max-width: 430px;
-    box-sizing: border-box;
-    padding: 10px 0px 14px 16px;
-    justify-content: flex-start;
+    padding: 10px 16px 14px;
   }
 }
 .searchBlank {
   display: flex;
-  flex-direction: row;
-  justify-content: flex-start;
   align-items: center;
   padding: 8px 9px;
   gap: 5px;
   border-radius: 8px;
+  min-width: 0;
+  flex: 1;
   border: 1px solid #a7a7ac;
+
   input {
+    min-width: 0;
+    width: 100%;
     border: none;
     outline: none;
     background: none;
@@ -66,14 +67,28 @@ p {
   }
 }
 
-@media (max-width: 575px) {
-  .header {
-    justify-content: flex-start;
-    gap: 10px;
+.loginBtn {
+  display: flex;
+  padding: 5px 11px;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 16px;
+  border: 1px solid #9d9da1;
+  background: #fff;
+}
 
-    .logo,
-    .search {
-      display: contents;
-    }
+.searchLogin {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  gap: 16px;
+  p {
+    color: #191919;
+    text-align: center;
+    font-family: "Noto Sans KR";
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 20px; /* 153.846% */
   }
 }
