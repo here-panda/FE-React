@@ -4,7 +4,12 @@ import CategoryList from "../CategoryList";
 import ProductGrid from "../ProductGrid";
 import { CATEGORIES } from "../../constant/category";
 
-const ProductListSection = ({ products, featureds, categories }) => {
+const ProductListSection = ({
+  products,
+  featureds,
+  categories,
+  pagination,
+}) => {
   const [selectedCategory, setSelectedCategory] = useState(CATEGORIES.all);
   const productList = useRef(null);
   const featuredIds = new Set((featureds ?? []).map(({ id }) => id));
@@ -44,7 +49,7 @@ const ProductListSection = ({ products, featureds, categories }) => {
           handleChangeCategory={handleChangeCategory}
         />
         <div className={styles.productsWrapper}>
-          <ProductGrid products={filteredProducts} />
+          <ProductGrid products={filteredProducts} pagination={pagination} />
         </div>
       </div>
     </section>
