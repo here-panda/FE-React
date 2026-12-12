@@ -13,7 +13,7 @@ function App() {
 
   const { data: homeData, isLoading: isLoadingHomeData } = useQuery({
     queryKey: ["home"],
-    queryFn: getHome,
+    queryFn: () => getHome(0),
   });
 
   return (
@@ -47,6 +47,7 @@ function App() {
               products={homeData?.products}
               featureds={homeData?.featured}
               categories={homeData?.categories}
+              pagination={homeData?.pagination}
             />
             <Footer />
           </div>
