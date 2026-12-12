@@ -3,7 +3,7 @@ import tape from "../../assets/회색 테이프.png";
 import Loading_Panda from "../../assets/loading panda.gif";
 
 const MobileFoodPicture = ({ src, caption }) => {
-  const captionArray = caption.split(",");
+  const captionArray = caption?.split(",");
   return (
     <div className={styles.pictureOutLine}>
       <img className={styles.tape} src={tape} />
@@ -12,7 +12,7 @@ const MobileFoodPicture = ({ src, caption }) => {
         src={src ? src : Loading_Panda}
       />
       <div className={styles.captionWrap}>
-        <p className={styles.captionText}>{captionArray[0] + "."}</p>
+        <p className={styles.captionText}>{captionArray?.[0] + "."}</p>
       </div>
     </div>
   );
