@@ -1,22 +1,40 @@
-import { useState } from "react";
+import { useCallback, useState } from "react";
 import { useInfiniteScroll } from "../../hooks/useInfinityScroll";
 import ProductCard from "../ProductCard";
 import styles from "./index.module.css";
+import { getHome } from "../../api/home";
 
-const ProductGrid = ({ products }) => {
+const ProductGrid = ({ products, pagination }) => {
+  const [items, setItems] = useState(products);
   const [isLoading, setIsLoading] = useState(false);
+  const [offset, setOffset] = useState(0);
+  const [isError, setIsError] = useState("");
+  const [hasNextPage, setHasNextPage] = useState(pagination.hasNextPage);
 
-  const sentineRef = useInfiniteScroll({
-    hasNextPage: true,
-    onLoadMore: async () => {
+  const getHomeData = async () => {
+    const result = await getHome(offset, 5);
+    return result;
+  };
+
+  const loadMore = useCallback(async () => {
+    if (isLoading || !hasNextPage) return;
+
+    try {
       setIsLoading(true);
-
-      console.log("더 불러오기");
-
-      await new Promise((resolve) => setTimeout(resolve, 1000));
-
+      const data = await getHomeData();
+      setItems((currentItems) => [...currentItems, ...data.products]);
+      setOffset(data.pagination.nextOffset);
+      setHasNextPage(data.pagination.hasNextPage);
+    } catch (err) {
+      setIsError(err);
+    } finally {
       setIsLoading(false);
-    },
+    }
+  }, [isLoading, hasNextPage]);
+
+  const targetRef = useInfiniteScroll({
+    hasNextPage: true,
+    onLoadMore: loadMore,
     rootMargin: "156px",
     isLoading,
     threshold: 0.3,
@@ -24,7 +42,7 @@ const ProductGrid = ({ products }) => {
 
   return (
     <section className={styles.container}>
-      {products?.map((product) => (
+      {items?.map((product) => (
         <ProductCard
           title={product.name}
           category={product.category}
@@ -33,7 +51,7 @@ const ProductGrid = ({ products }) => {
         />
       ))}
 
-      <div ref={sentineRef}>asdasdas</div>
+      <div ref={targetRef} aria-hidden="true" />
     </section>
   );
 };
