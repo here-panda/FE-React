@@ -13,7 +13,7 @@ const MobileHotItem = ({
   return (
     <div className={styles.HotItem}>
       <div className={styles.hotItemText}>
-        <Badge title={location?.split(" ")[0] + " 디저트 픽"} />
+        <Badge title={location?.split(" ")?.[0] + " 디저트 픽"} />
         <h1 className={styles.mainText}>{name}</h1>
         <p className={styles.infoText}>{location}</p>
         <div className={styles.photoBtn}>
