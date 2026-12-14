@@ -19,9 +19,7 @@ const ProductGrid = ({ products, pagination }) => {
   };
 
   const loadMore = useCallback(async () => {
-    console.log(1);
     if (isLoading || !hasNextPage) return;
-    console.log(2);
 
     try {
       setIsLoading(true);
@@ -52,6 +50,7 @@ const ProductGrid = ({ products, pagination }) => {
           category={product.category}
           src={product?.imageUrl}
           instagramUrl={product?.sources[0]?.sourceUrl}
+          id={product.id}
         />
       ))}
 

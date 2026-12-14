@@ -55,3 +55,24 @@
     line-height: normal;
   }
 }
+
+.like {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: white;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  outline: none;
+  border: none;
+}
+.likePanda {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
