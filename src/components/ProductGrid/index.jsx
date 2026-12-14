@@ -51,6 +51,7 @@ const ProductGrid = ({ products, pagination }) => {
           src={product?.imageUrl}
           instagramUrl={product?.sources[0]?.sourceUrl}
           id={product.id}
+          favorite={product.favorite}
         />
       ))}
 

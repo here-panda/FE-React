@@ -8,8 +8,8 @@ import { useState } from "react";
 import { updateLikedItem } from "../../api/home";
 import { useMutation } from "@tanstack/react-query";
 
-const ProductCard = ({ id, title, category, src, instagramUrl }) => {
-  const [isliked, setIsLiked] = useState(false);
+const ProductCard = ({ id, title, category, src, instagramUrl, favorite }) => {
+  const [isliked, setIsLiked] = useState(favorite);
   const { mutate } = useMutation({
     mutationFn: (id) => {
       return updateLikedItem(id);
