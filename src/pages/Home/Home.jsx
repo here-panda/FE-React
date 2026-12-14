@@ -47,6 +47,7 @@ const HomePage = () => {
               products={homeData?.products}
               featureds={homeData?.featured}
               categories={homeData?.categories}
+              pagination={homeData?.pagination}
             />
             <Footer />
           </div>

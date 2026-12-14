@@ -5,6 +5,7 @@ import styles from "./index.module.css";
 import { getHome } from "../../api/home";
 
 const ProductGrid = ({ products, pagination }) => {
+  console.log(pagination);
   const [items, setItems] = useState(products);
   const [isLoading, setIsLoading] = useState(false);
   const [offset, setOffset] = useState(0);
@@ -13,11 +14,14 @@ const ProductGrid = ({ products, pagination }) => {
 
   const getHomeData = async () => {
     const result = await getHome(offset, 5);
+    console.log(result);
     return result;
   };
 
   const loadMore = useCallback(async () => {
+    console.log(1);
     if (isLoading || !hasNextPage) return;
+    console.log(2);
 
     try {
       setIsLoading(true);
