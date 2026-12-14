@@ -18,5 +18,6 @@ api.interceptors.response.use(
 );
 
 export const getHome = async (offset = 0, limit = 5) => {
+  console.log(offset);
   return api.get(`/v1/home?limit=${limit}&offset=${offset}`);
 };

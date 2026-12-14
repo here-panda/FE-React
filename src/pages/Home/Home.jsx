@@ -13,7 +13,7 @@ const HomePage = () => {
 
   const { data: homeData, isLoading } = useQuery({
     queryKey: ["home"],
-    queryFn: getHome,
+    queryFn: () => getHome(),
   });
 
   return (

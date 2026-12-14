@@ -9,7 +9,7 @@ const ProductGrid = ({ products, pagination }) => {
   const [isLoading, setIsLoading] = useState(false);
   const [offset, setOffset] = useState(0);
   const [isError, setIsError] = useState("");
-  const [hasNextPage, setHasNextPage] = useState(pagination.hasNextPage);
+  const [hasNextPage, setHasNextPage] = useState(pagination?.hasNextPage);
 
   const getHomeData = async () => {
     const result = await getHome(offset, 5);
