@@ -1,8 +1,8 @@
 import { useRef, useState } from "react";
 import styles from "./index.module.css";
 import CategoryList from "../CategoryList";
-import ProductGrid from "../ProductGrid";
 import { CATEGORIES } from "../../constant/category";
+import ProductGridContainer from "../ProductGridContainer";
 
 const ProductListSection = ({
   products,
@@ -49,7 +49,10 @@ const ProductListSection = ({
           handleChangeCategory={handleChangeCategory}
         />
         <div className={styles.productsWrapper}>
-          <ProductGrid products={filteredProducts} pagination={pagination} />
+          <ProductGridContainer
+            products={filteredProducts}
+            pagination={pagination}
+          />
         </div>
       </div>
     </section>

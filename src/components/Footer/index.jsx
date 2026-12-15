@@ -3,10 +3,12 @@ import homeIcon from "../../assets/homeIcon.svg";
 import likeIcon from "../../assets/likeIcon.svg";
 import searchIcon from "../../assets/searchIcon.svg";
 import { useTab } from "../../store/tabStore";
+import { useNavigate } from "react-router";
 
 const Footer = () => {
   const currentTab = useTab((state) => state.tab);
   const handleChangeTab = useTab((state) => state.updateTab);
+  const navigate = useNavigate();
 
   const TAB = {
     홈: "home",
@@ -15,9 +17,9 @@ const Footer = () => {
   };
 
   const TAB_MENU = [
-    { title: "홈", icon: homeIcon, href: "" },
+    { title: "홈", icon: homeIcon, href: "/" },
     { title: "탐색", icon: searchIcon, href: "" },
-    { title: "찜", icon: likeIcon, href: "" },
+    { title: "찜", icon: likeIcon, href: "/liked-list" },
   ];
 
   return (
@@ -28,6 +30,7 @@ const Footer = () => {
           className={`${styles.tab} ${currentTab === TAB[tab.title] && styles.active}`}
           onClick={() => {
             handleChangeTab(TAB[tab.title]);
+            navigate(tab.href);
           }}
         >
           <img

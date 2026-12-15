@@ -5,14 +5,18 @@ import { CATEGORIES } from "../../constant/category";
 import panda from "../../assets/panda-like.svg";
 import likePanda from "../../assets/panda-thumbs-up.svg";
 import { useState } from "react";
-import { updateLikedItem } from "../../api/home";
+import { DeleteLikedItem, updateLikedItem } from "../../api/home";
 import { useMutation } from "@tanstack/react-query";
 
 const ProductCard = ({ id, title, category, src, instagramUrl, favorite }) => {
-  const [isliked, setIsLiked] = useState(favorite);
+  const [isLiked, setIsLiked] = useState(favorite);
   const { mutate } = useMutation({
     mutationFn: (id) => {
-      return updateLikedItem(id);
+      if (!isLiked) {
+        DeleteLikedItem(id);
+      } else {
+        updateLikedItem(id);
+      }
     },
   });
 
@@ -29,7 +33,7 @@ const ProductCard = ({ id, title, category, src, instagramUrl, favorite }) => {
           }}
           className={styles.like}
         >
-          <img src={isliked ? likePanda : panda} className={styles.likePanda} />
+          <img src={isLiked ? likePanda : panda} className={styles.likePanda} />
         </button>
         <div className={styles.FoodPicture}>
           <img

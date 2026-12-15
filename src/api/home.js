@@ -22,7 +22,17 @@ export const getHome = async (offset = 0, limit = 5) => {
   return api.get(`/v1/home?limit=${limit}&offset=${offset}`);
 };
 
+export const getLikedList = async () => {
+  const result = await api.get(`/v1/me/favorites`);
+  return result;
+};
+
 export const updateLikedItem = async (id) => {
   const result = await api.put(`/v1/me/favorites/${id}`);
+  return result;
+};
+
+export const DeleteLikedItem = async (id) => {
+  const result = await api.delete(`/v1/me/favorites/${id}`);
   return result;
 };
