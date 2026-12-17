@@ -4,7 +4,7 @@
   box-shadow: 8px 8px 0 0 #191919;
   padding: 12.6px 11.6px 15px 13.2px;
   position: relative;
-  width: fit-content;
+  /* width: fit-content; */
   text-decoration: none;
 }
 
