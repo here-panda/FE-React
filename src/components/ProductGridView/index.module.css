@@ -3,10 +3,12 @@
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 40px;
   min-height: 371px;
-  align-items: start;
 
   @media (max-width: 1000px) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+    min-height: 0px;
+    max-height: 282px;
+    height: 100%;
   }
 
   @media (max-width: 750px) {
