@@ -1,7 +1,7 @@
 import KakaoLogin from "./pages/KakaoLogin";
 import { Route, Routes } from "react-router";
 import HomePage from "./pages/Home/Home";
-import LikedListSection from "./components/LikedListSection";
+import LikedListSection from "./pages/LikedListSection";
 import SearchList from "./pages/SearchList";
 
 function App() {
