@@ -3,12 +3,15 @@ import homeIcon from "../../assets/homeIcon.svg";
 import likeIcon from "../../assets/likeIcon.svg";
 import searchIcon from "../../assets/searchIcon.svg";
 import { useTab } from "../../store/tabStore";
-import { useNavigate } from "react-router";
+import { useNavigate, useSearchParams } from "react-router";
 
 const Footer = () => {
   const currentTab = useTab((state) => state.tab);
   const handleChangeTab = useTab((state) => state.updateTab);
   const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
+  const query = searchParams.get("q") ?? "";
+  console.log(query);
 
   const TAB = {
     홈: "home",
@@ -17,9 +20,17 @@ const Footer = () => {
   };
 
   const TAB_MENU = [
-    { title: "홈", icon: homeIcon, href: "/" },
-    { title: "탐색", icon: searchIcon, href: "" },
-    { title: "찜", icon: likeIcon, href: "/liked-list" },
+    { title: "홈", icon: homeIcon, href: `/${query ? "?q=" + query : ""}` },
+    {
+      title: "탐색",
+      icon: searchIcon,
+      href: `/search${query ? "?q=" + query : ""} `,
+    },
+    {
+      title: "찜",
+      icon: likeIcon,
+      href: `/liked-list${query ? "?q=" + query : ""}`,
+    },
   ];
 
   return (
@@ -30,6 +41,7 @@ const Footer = () => {
           className={`${styles.tab} ${currentTab === TAB[tab.title] && styles.active}`}
           onClick={() => {
             handleChangeTab(TAB[tab.title]);
+            console.log(tab.href);
             navigate(tab.href);
           }}
         >

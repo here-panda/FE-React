@@ -1,0 +1,11 @@
+.container {
+  padding: 36px 140px;
+}
+
+.mainText {
+  color: #191919;
+  font-family: "Noto Serif KR";
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 48px;
+}

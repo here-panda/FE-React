@@ -10,7 +10,6 @@ const LikedListSection = () => {
     queryKey: ["liked"],
     queryFn: () => getLikedList(),
   });
-  console.log(likedData);
   return (
     <>
       <Header />
