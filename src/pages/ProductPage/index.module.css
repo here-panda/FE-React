@@ -1,0 +1,121 @@
+.container {
+  padding: 24px 80px 63px;
+  @media (max-width: 575px) {
+    padding: 14px 20px 63px;
+  }
+}
+
+.menu {
+  display: flex;
+  width: 105px;
+  height: 34px;
+  padding: 5px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 3px;
+  border: 1px solid #191919;
+  background: #fff;
+  p {
+    color: #191919;
+    font-family: "Noto Serif KR";
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 18px;
+  }
+}
+
+.mainContent {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  gap: 45px;
+  @media (max-width: 575px) {
+    flex-direction: column;
+  }
+}
+.productName {
+  color: #191919;
+  font-family: "Noto Serif KR";
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 53px;
+  padding-bottom: 9px;
+}
+.productCaption {
+  color: #191919;
+  font-family: "Noto Serif KR";
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+}
+.menuText {
+  color: #191919;
+  font-family: "Noto Serif KR";
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 31px;
+  padding-bottom: 6px;
+}
+.instarLink {
+  color: #191919;
+  font-family: "Noto Sans KR";
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 20px;
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-skip-ink: auto;
+  text-decoration-thickness: auto;
+  text-underline-offset: auto;
+}
+.category {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 9px;
+  padding-bottom: 9px;
+  button {
+    display: flex;
+    padding: 3.5px 10.5px;
+    justify-content: center;
+    align-items: center;
+    color: #191919;
+    font-family: "Noto Serif KR";
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 16px;
+  }
+  p {
+    color: #545454;
+    font-family: "Noto Sans KR";
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 19px;
+  }
+}
+.infoText {
+  color: #545454;
+  font-family: "Noto Sans KR";
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+  padding-bottom: 6px;
+}
+.divider {
+  width: 520px;
+  height: 1px;
+  background: #d6d6d9;
+  margin: 18px 0;
+  @media (max-width: 575px) {
+    max-width: 350px;
+  }
+}
+.infoSection {
+  max-width: 520px;
+  @media (max-width: 575px) {
+    max-width: 350px;
+  }
+}

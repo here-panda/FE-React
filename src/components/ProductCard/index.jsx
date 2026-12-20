@@ -8,7 +8,7 @@ import { useState } from "react";
 import { DeleteLikedItem, updateLikedItem } from "../../api/home";
 import { useMutation } from "@tanstack/react-query";
 
-const ProductCard = ({ id, title, category, src, instagramUrl, favorite }) => {
+const ProductCard = ({ id, title, category, src, favorite }) => {
   const [isLiked, setIsLiked] = useState(favorite);
   const { mutate } = useMutation({
     mutationFn: (id) => {
@@ -21,7 +21,7 @@ const ProductCard = ({ id, title, category, src, instagramUrl, favorite }) => {
   });
 
   return (
-    <a href={instagramUrl} target="_blank" className={styles.pictureOutLine}>
+    <a href={`/product/${id}`} className={styles.pictureOutLine}>
       <img className={styles.tape} src={tape} />
       <button
         onClick={(event) => {

@@ -41,7 +41,6 @@ const Footer = () => {
           className={`${styles.tab} ${currentTab === TAB[tab.title] && styles.active}`}
           onClick={() => {
             handleChangeTab(TAB[tab.title]);
-            console.log(tab.href);
             navigate(tab.href);
           }}
         >

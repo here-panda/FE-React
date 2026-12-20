@@ -9,7 +9,9 @@ const Header = () => {
     <header className={styles.container}>
       <div className={styles.logo}>
         <img src={panda} className={styles.character} />
-        <h1>여기판다</h1>
+        <h1 onClick={() => navigate("/")} className={styles.mainText}>
+          여기판다
+        </h1>
       </div>
       <div className={styles.searchLogin}>
         <SearchBar />

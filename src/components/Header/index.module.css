@@ -59,6 +59,7 @@ p {
   border-radius: 16px;
   border: 1px solid #9d9da1;
   background: #fff;
+  cursor: pointer;
 }
 
 .searchLogin {
@@ -74,4 +75,7 @@ p {
     font-weight: 700;
     line-height: 20px; /* 153.846% */
   }
+}
+.mainText {
+  cursor: pointer;
 }

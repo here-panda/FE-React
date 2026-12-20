@@ -17,6 +17,7 @@
   border: 1px solid #191919;
   background: #c9c9cd;
   box-shadow: 2px 0px 0 0 #191919;
+  cursor: pointer;
   @media (max-width: 575px) {
     height: 45px;
     padding: 0 14px 0 16px;

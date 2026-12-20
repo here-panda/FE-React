@@ -26,6 +26,7 @@
   gap: 12px;
   align-items: center;
   justify-content: center;
+  cursor: pointer;
 
   width: 64px;
   padding: 8px 20px;

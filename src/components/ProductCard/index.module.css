@@ -71,6 +71,7 @@
   align-items: center;
   outline: none;
   border: none;
+  cursor: pointer;
 }
 .likePanda {
   width: 24px;

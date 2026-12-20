@@ -32,6 +32,11 @@ export const getSearch = async (name) => {
   return result;
 };
 
+export const getProductDetail = async (id) => {
+  const result = await api.get(`/v1/products/${id}`);
+  return result;
+};
+
 export const updateLikedItem = async (id) => {
   const result = await api.put(`/v1/me/favorites/${id}`);
   return result;
