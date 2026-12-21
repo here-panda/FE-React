@@ -18,8 +18,11 @@ api.interceptors.response.use(
   },
 );
 
-export const getHome = async (offset = 0, limit = 5) => {
-  return api.get(`/v1/home?limit=${limit}&offset=${offset}`);
+export const getHome = async (offset = 0, limit = 5, category = null) => {
+  const resource = `/v1/home?limit=${limit}&offset=${offset}`;
+  const categoryResource = category ? `&category=${category}` : "";
+
+  return api.get(resource + categoryResource);
 };
 
 export const getLikedList = async () => {

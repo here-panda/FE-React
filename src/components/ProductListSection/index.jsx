@@ -1,29 +1,26 @@
-import { useRef, useState } from "react";
+import { useRef } from "react";
 import styles from "./index.module.css";
 import CategoryList from "../CategoryList";
-import { CATEGORIES } from "../../constant/category";
 import ProductGridContainer from "../ProductGridContainer";
+import { useCategory } from "../../store/categoryStore";
 
 const ProductListSection = ({
   products,
   featureds,
   categories,
   pagination,
+  refetch,
 }) => {
-  const [selectedCategory, setSelectedCategory] = useState(CATEGORIES.all);
   const productList = useRef(null);
   const featuredIds = new Set((featureds ?? []).map(({ id }) => id));
-
-  const filteredProducts = (products ?? []).filter(({ id, category }) => {
-    const matchesCategory =
-      selectedCategory === CATEGORIES.all ||
-      CATEGORIES[category] === selectedCategory;
-
-    return !featuredIds.has(id) && matchesCategory;
+  const selectedCategory = useCategory((state) => state.category);
+  const updateCategory = useCategory((state) => state.updateCategory);
+  const filteredProducts = (products ?? []).filter(({ id }) => {
+    return !featuredIds.has(id);
   });
 
   function handleChangeCategory(category) {
-    setSelectedCategory(category);
+    updateCategory(category);
     requestAnimationFrame(() => {
       const reduceMotion = window.matchMedia(
         "(prefers-reduced-motion: reduce)",
@@ -47,6 +44,7 @@ const ProductListSection = ({
           categories={categories ?? []}
           selectedCategory={selectedCategory}
           handleChangeCategory={handleChangeCategory}
+          refetch={refetch}
         />
         <div className={styles.productsWrapper}>
           <ProductGridContainer

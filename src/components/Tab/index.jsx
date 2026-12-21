@@ -1,12 +1,15 @@
 import styles from "./index.module.css";
 
-const Tab = ({ isSelected, title, handleChangeCategory }) => {
+const Tab = ({ isSelected, category, handleChangeCategory, refetch }) => {
   return (
     <button
       className={`${styles.PickBadge} ${isSelected && styles.active}`}
-      onClick={() => handleChangeCategory(title)}
+      onClick={async () => {
+        await handleChangeCategory(category.id);
+        refetch();
+      }}
     >
-      <p>{title}</p>
+      <p>{category.name}</p>
     </button>
   );
 };

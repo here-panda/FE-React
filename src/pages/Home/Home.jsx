@@ -7,13 +7,18 @@ import ProductListSection from "../../components/ProductListSection";
 import { useIsMobile } from "../../hooks/useIsMobile";
 import { getHome } from "../../api/home";
 import styles from "./index.module.css";
+import { useCategory } from "../../store/categoryStore";
 
 const HomePage = () => {
   const isMobile = useIsMobile(575);
-
-  const { data: homeData, isLoading } = useQuery({
+  const category = useCategory((state) => state.category);
+  const {
+    data: homeData,
+    isLoading,
+    refetch,
+  } = useQuery({
     queryKey: ["home"],
-    queryFn: () => getHome(),
+    queryFn: () => getHome(0, 5, category),
   });
 
   return (
@@ -48,6 +53,7 @@ const HomePage = () => {
               featureds={homeData?.featured}
               categories={homeData?.categories}
               pagination={homeData?.pagination}
+              refetch={refetch}
             />
             <Footer />
           </div>
