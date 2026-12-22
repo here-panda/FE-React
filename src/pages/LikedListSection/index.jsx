@@ -6,9 +6,19 @@ import Footer from "../../components/Footer";
 import ProductGridView from "../../components/ProductGridView";
 
 const LikedListSection = () => {
+  const updateTime = (now = new Date()) => {
+    const update9AM = new Date();
+    update9AM.setTime(9, 0, 0, 0);
+    if (now > update9AM) {
+      update9AM.getDate() + 1;
+    }
+    return update9AM.getTime() - now.getTime();
+  };
+
   const { data: likedData } = useQuery({
     queryKey: ["liked"],
     queryFn: () => getLikedList(),
+    cacheTime: updateTime,
   });
   return (
     <>

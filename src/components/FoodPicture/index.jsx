@@ -11,6 +11,7 @@ const FoodPicture = ({ src, caption, width, height }) => {
       <div className={styles.FoodPicture}>
         {" "}
         <img
+          loading="lazy"
           style={{
             width: `${width}px`,
             height: `${height}px`,

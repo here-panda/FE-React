@@ -10,10 +10,20 @@ const SearchList = () => {
   const [searchParams] = useSearchParams();
   const query = searchParams.get("q") ?? "";
 
+  const updateTime = (now = new Date()) => {
+    const update9AM = new Date();
+    update9AM.setTime(9, 0, 0, 0);
+    if (now > update9AM) {
+      update9AM.getDate() + 1;
+    }
+    return update9AM.getTime() - now.getTime();
+  };
+
   const { data } = useQuery({
     queryKey: ["search", query],
     queryFn: () => getSearch(query),
     enabled: Boolean(query),
+    cacheTime: updateTime,
   });
   return (
     <>

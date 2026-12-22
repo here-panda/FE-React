@@ -1,18 +1,28 @@
 import { useParams } from "react-router";
 import Header from "../../components/Header";
-import ProductCard from "../../components/ProductCard";
 import styles from "./index.module.css";
 import { useQuery } from "@tanstack/react-query";
 import { getProductDetail } from "../../api/home";
 import NaverMap from "../../components/NaverMap";
+import ProductDetailCard from "../../components/ProductDetailCard ";
 
 const ProductPage = () => {
   const { id } = useParams();
+
+  const updateTime = (now = new Date()) => {
+    const update9AM = new Date();
+    update9AM.setTime(9, 0, 0, 0);
+    if (now > update9AM) {
+      update9AM.getDate() + 1;
+    }
+    return update9AM.getTime() - now.getTime();
+  };
 
   const { data } = useQuery({
     queryKey: ["product", id],
     queryFn: () => getProductDetail(id),
     enabled: Boolean(id),
+    cacheTime: updateTime,
   });
 
   const categoryLabels = {
@@ -35,7 +45,7 @@ const ProductPage = () => {
           <p>‹ 상품 목록</p>
         </button>
         <div className={styles.mainContent}>
-          <ProductCard src={data?.imageUrl} />
+          <ProductDetailCard src={data?.imageUrl} />
           <div className={styles.infoSection}>
             <div className={styles.category}>
               <button>{categoryName}</button>

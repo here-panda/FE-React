@@ -5,7 +5,7 @@ const NaverMap = ({ latitude, longitude, storeName }) => {
   const mapElement = useRef(null);
 
   useEffect(() => {
-    if (!window.naver || !mapElement.current) return;
+    if (!window.naver || !mapElement.current || !latitude || !longitude) return;
 
     const position = new window.naver.maps.LatLng(latitude, longitude);
 
@@ -23,6 +23,8 @@ const NaverMap = ({ latitude, longitude, storeName }) => {
       map,
       position,
     });
+
+    return () => {};
   }, [latitude, longitude]);
 
   const openDirections = () => {
@@ -48,7 +50,7 @@ const NaverMap = ({ latitude, longitude, storeName }) => {
 
   return (
     <div>
-      <div ref={mapElement} style={{ width: "100%", height: "250px" }} />;
+      <div ref={mapElement} style={{ width: "100%", height: "250px" }} />
       <button onClick={openDirections} className={styles.mapBtn}>
         <p>네이버 지도에서 보기 ↗</p>
       </button>

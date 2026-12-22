@@ -18,7 +18,7 @@ api.interceptors.response.use(
   },
 );
 
-export const getHome = async (offset = 0, limit = 5, category = null) => {
+export const getHome = async ({ offset = 0, limit = 5, category = null }) => {
   const resource = `/v1/home?limit=${limit}&offset=${offset}`;
   const categoryResource = category ? `&category=${category}` : "";
 
@@ -45,7 +45,7 @@ export const updateLikedItem = async (id) => {
   return result;
 };
 
-export const DeleteLikedItem = async (id) => {
+export const deleteLikedItem = async (id) => {
   const result = await api.delete(`/v1/me/favorites/${id}`);
   return result;
 };
